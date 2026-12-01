@@ -21,7 +21,7 @@
                 "open_issues": 36,
                 "owner": "WooooDyy",
                 "repo": "LLM-Agent-Paper-List",
-                "stars": 8267,
+                "stars": 8266,
                 "topics": [
                   "agent",
                   "large-language-models",
@@ -69,7 +69,7 @@
                 "open_issues": 9,
                 "owner": "HCPLab-SYSU",
                 "repo": "Embodied_AI_Paper_List",
-                "stars": 2196,
+                "stars": 2195,
                 "topics": [
                   "agent",
                   "causality",
@@ -351,10 +351,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-01-21T10:12:33Z",
-                "open_issues": 168,
+                "open_issues": 169,
                 "owner": "FoundationAgents",
                 "repo": "MetaGPT",
-                "stars": 71519,
+                "stars": 71534,
                 "topics": [
                   "agent",
                   "gpt",
@@ -378,10 +378,10 @@
                 "language": "Python",
                 "license": "CC-BY-4.0",
                 "last_commit": "2026-11-12T10:19:36Z",
-                "open_issues": 1179,
+                "open_issues": 1178,
                 "owner": "microsoft",
                 "repo": "autogen",
-                "stars": 61969,
+                "stars": 61962,
                 "topics": [
                   "agentic",
                   "agentic-agi",
@@ -413,7 +413,7 @@
                 "open_issues": 36,
                 "owner": "WooooDyy",
                 "repo": "LLM-Agent-Paper-List",
-                "stars": 8267,
+                "stars": 8266,
                 "topics": [
                   "agent",
                   "large-language-models",
@@ -462,7 +462,7 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2024-09-09T05:47:44Z",
-                "open_issues": 39,
+                "open_issues": 40,
                 "owner": "OpenBMB",
                 "repo": "AgentVerse",
                 "stars": 5161,
@@ -492,7 +492,7 @@
                 "open_issues": 89,
                 "owner": "modelscope",
                 "repo": "ms-agent",
-                "stars": 4434,
+                "stars": 4437,
                 "topics": [
                   "agentic-insight",
                   "agentic-search",
@@ -520,7 +520,7 @@
                 "open_issues": 81,
                 "owner": "THUDM",
                 "repo": "AgentBench",
-                "stars": 3836,
+                "stars": 3837,
                 "topics": [
                   "chatgpt",
                   "gpt-4",
@@ -603,10 +603,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-01-21T10:12:33Z",
-                    "open_issues": 168,
+                    "open_issues": 169,
                     "owner": "FoundationAgents",
                     "repo": "MetaGPT",
-                    "stars": 71519,
+                    "stars": 71534,
                     "topics": [
                       "agent",
                       "gpt",
@@ -633,7 +633,7 @@
                     "open_issues": 69,
                     "owner": "zai-org",
                     "repo": "CogVLM",
-                    "stars": 6742,
+                    "stars": 6741,
                     "topics": [
                       "cross-modality",
                       "language-model",
@@ -685,7 +685,7 @@
                     "open_issues": 81,
                     "owner": "THUDM",
                     "repo": "AgentBench",
-                    "stars": 3836,
+                    "stars": 3837,
                     "topics": [
                       "chatgpt",
                       "gpt-4",
@@ -801,7 +801,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:14:59.268Z",
+    "last_updated": "2026-12-01T00:05:05.267Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome papers on Embodied AI and related research/industry-driven resources.",
@@ -813,7 +813,7 @@
       "open_issues": 7,
       "owner": "haoranD",
       "repo": "Awesome-Embodied-AI",
-      "stars": 540,
+      "stars": 541,
       "topics": [
         "awesome",
         "awesome-list",
